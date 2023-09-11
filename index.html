@@ -9,12 +9,14 @@
   <body style="margin: 0px; overflow:  hidden;">
     <a-scene embedded arjs>
             <a-assets>
-                <a-asset-item id="modelo" src="https://cdn.glitch.global/f83eeeb4-dea3-4081-87aa-1224dd105c5c/untitled2.dae?v=1692836831676"
+                <!--<a-asset-item id="modelo" src="https://cdn.glitch.global/f83eeeb4-dea3-4081-87aa-1224dd105c5c/untitled2.dae?v=1692836831676"-->
+                <a-asset-item id="modelo" src="https://cdn.glitch.global/f83eeeb4-dea3-4081-87aa-1224dd105c5c/untitled.glb?v=1694454710098"
                 ></a-asset-item>
             </a-assets>
 
             <a-marker preset="kanji">
-                <a-entity collada-model="#modelo" scale="0.3  0.3  0.3" rotation="0 90 90">
+                <!--<a-entity collada-model="#modelo" scale="0.3  0.3  0.3" rotation="0 90 90">-->
+                    <a-entity gltf-model="#modelo" scale="0.3  0.3  0.3" rotation="0 90 90">
                   <a-animation attribute="rotation"
                dur="10000"               
                to="360 90 90"               
