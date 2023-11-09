@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+  <html>
+  <head>
+    <script src="https://aframe.io/releases/1.4.0/aframe.min.js"></script>
+    <script src="https://raw.githack.com/AR-js-org/AR.js/master/aframe/build/aframe-ar.js"></script>
+    
+  </head>
+    
+  <body style="margin: 0px; overflow:  hidden;">
+    <a-scene embedded arjs>
+      <a-assets>
+      <!--        <a-asset-item id="modelo" src="https://cdn.glitch.global/f83eeeb4-dea3-4081-87aa-1224dd105c5c/untitled.glb?v=1694471022846"                            
+                ></a-asset-item>-->                        
+        <a-asset-item id="modelo" src="https://cdn.glitch.global/f83eeeb4-dea3-4081-87aa-1224dd105c5c/untitledA.fbx?v=1694667322372"                            
+                ></a-asset-item>
+            </a-assets>
+      
+              <a-marker preset="kanji">                
+              <a-entity rotation="0 0 0" animation="property: rotation; to: 0 380 0; dir:reverse; loop: true; dur: 10000">
+              <!--<a-entity gltf-model="#modelo" scale="0.3  0.3  0.3" rotation="0 0 0"></a-entity>-->
+                <a-entity fbx-model="src: url(https://cdn.glitch.global/f83eeeb4-dea3-4081-87aa-1224dd105c5c/untitledA.fbx?v=1694667322372);" scale="0.3  0.3  0.3" rotation="0 0 0" ></a-entity>                
+              </a-entity>
+            </a-marker>
+        <a-entity camera></a-entity>
+    </a-scene>
+  </body>
+</html>
