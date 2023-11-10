@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+  <html>
+  <head>
+    <script src="https://aframe.io/releases/1.4.0/aframe.min.js"></script>    
+  </head>
+    
+  <body style="margin: 0px; overflow:  hidden;">
+    <a-scene stats>                                      
+      <a-entity position="0 0 -3"
+                animation="property: rotation; dur: 500; to: 0 -360 0; easing: linear; loop: true"
+                gltf-model="url(https://cdn.glitch.global/f83eeeb4-dea3-4081-87aa-1224dd105c5c/untitled.glb?v=1694471022846)"
+                ></a-entity>
+      
+      <a-entity rotation="0 0 0" animation="property: rotation; to: 0 360 0; loop: true; dur: 1000; easing: linear">
+        <a-entity position="10 0 0" gltf-model="url(https://cdn.glitch.global/f83eeeb4-dea3-4081-87aa-1224dd105c5c/untitled.glb?v=1694471022846)"></a-entity>
+</a-entity>          
+
+      <a-sky color="#adfaff"></a-sky>
+    </a-scene>
+  </body>
+</html>
