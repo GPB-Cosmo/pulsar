@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+  <html>
+  <head>
+    <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+    <script src="https://raw.githack.com/AR-js-org/AR.js/master/aframe/build/aframe-ar.js"></script>
+    
+  </head>
+    
+  <body style="margin: 0px; overflow:  hidden;">
+    <a-scene embedded arjs>      
+      <!--
+      PENDIENTE: HACER CONO DE FOTONES, PREPARAR EL MODELO PARA MODIFICAR TAMAÑO Y CANTIDAD PARA EXPORTARLO Y LLEVARLO A LA VISUALIZACIÓN.
+      CAMBIAR EL ÁNCULO DEL JET DE FOTONES
+      MODIFICAR EL ÁNGULO DEL MODELO PARA HACER COINCIDIR EL JET DE FOTONES CON LA CÁMARA
+      TRABAJAR CON LA VELOCIDAD DEL AUDIO
+      <a-assets>
+         <audio id="pulsar" src="https://cdn.glitch.global/f83eeeb4-dea3-4081-87aa-1224dd105c5c/vela.mp3?v=1737587271489"></audio>
+      </a-assets>-->
+              <a-marker preset="kanji">
+                
+              <a-entity rotation="0 0 100"> 
+                <!--Eje de rotación horizontal y paralelo a la cámara -->
+                <!--The Vela Pulsar lies near the centre of the Vela supernova 
+                remnant, which is the debris of the explosion of a massive star 
+                about 10,000 years ago. The pulsar is the collapsed core of this star, 
+                rotating with a period of 89 milliseconds or about 11 times a second.
+                USAR EL SONIDO CORRESPONDIENTE
+                https://www.jb.man.ac.uk/research/pulsar/Education/ (Jodrell Bank Centre for Astrophysics)
+                https://www.compadre.org/osp/EJSS/3943/103.htm 
+                https://www.parkes.atnf.csiro.au/people/sar049/eternal_life/supernova/pulsars.html -->
+                <a-entity scale="0.3 0.3 0.3" 
+                animation="property: rotation; dur: 8900; to: 0 -360 0; easing: linear; loop: true" 
+                          
+                gltf-model="url(https://cdn.glitch.global/f83eeeb4-dea3-4081-87aa-1224dd105c5c/pulsar%20angulo%20correcto%20mesh.glb?v=1739335480309)"
+                          sound="src: url(https://cdn.glitch.global/f83eeeb4-dea3-4081-87aa-1224dd105c5c/vela.mp3?v=1737587271489); autoplay: true"
+                ></a-entity>
+                <!--<a-sound src="#pulsar"></a-sound>-->
+                <!--<a-text value="Las estrellas de neutrones son el remanente de una estrella masiva (varias veces la masa del sol) que ha agotado su combustible nuclear y colapsa bajo su propia gravedad explotando en forma de una supernova, el radio del núcleo de la estrella disminuye hasta unos pocos kilómetros y la materia se comprime hasta altísimas densidades donde los electrones y protones forman neutrones los cuales generan la presión que mantiene al sistema estable."></a-text>-->
+              </a-entity>
+                
+                
+                
+                <!--
+              <a-entity scale="0.3 0.3 0.3"
+                
+                gltf-model="url(https://cdn.glitch.global/f83eeeb4-dea3-4081-87aa-1224dd105c5c/particulas1.glb?v=1709588192495)"
+                ></a-entity>-->
+                                
+            </a-marker>
+        <a-entity camera></a-entity>
+    </a-scene>
+  </body>
+</html>
