@@ -9,29 +9,14 @@
           <a-assets>
             <video id="video1" autoplay loop="false" src="https://cdn.glitch.me/f83eeeb4-dea3-4081-87aa-1224dd105c5c/video1.mp4?v=1745940367807"></video>
           </a-assets>
-
-          <!-- Using the asset management system. -->
-          <a-video position="0 2 -10" src="#video1" width="12.8" height="7.2"></a-video>
       
-               <a-entity rotation="0 90 90">                 
-                <a-entity scale="0.5 0.5 0.5" position="0 -10 0"
-                animation="property: rotation; dur: 8900; to: 0 -360 0; easing: linear; loop: true"                           
-                gltf-model="url(https://cdn.glitch.me/f83eeeb4-dea3-4081-87aa-1224dd105c5c/estrella%20campo%20jets%20rellenos.glb?v=1743577809374)"
-                sound="src: url(https://cdn.glitch.global/f83eeeb4-dea3-4081-87aa-1224dd105c5c/mix_3m42s%20(audio-joiner.com).mp3?v=1744179588052); autoplay: true"          
-                ></a-entity>  
-                
-                <!--position="0 -10 3"                
-                https://science.nasa.gov/universe/neutron-stars-are-weird/ ->>> https://esahubble.org/videos/hubblecast64a/ 
-                https://science.nasa.gov/asset/hubble/x-ray-view-of-crab-nebula/
-                https://www.nasa.gov/news-release/nasas-chandra-sees-runaway-pulsar-firing-an-extraordinary-jet/
-                https://www.nasa.gov/news-release/nasas-chandra-sees-runaway-pulsar-firing-an-extraordinary-jet/
-                https://science.nasa.gov/universe/cosmic-couples-and-devastating-breakups/ ->> https://svs.gsfc.nasa.gov/12740/
-                -->
-                 
-                <a-entity scale="0.5 0.5 0.5" position="0 -10 0"                           
-                gltf-model="url(https://cdn.glitch.global/f83eeeb4-dea3-4081-87aa-1224dd105c5c/texto%20eje%20de%20rotacion.glb?v=1739938519946)"                          
-                ></a-entity>                
-              </a-entity>
+          <a-video position="0 2 -10" src="#video1" width="12.8" height="7.2"
+                   visible="false"
+                   animation="property: visible ; to: true;loop:1;"
+                   animation__2="property: visible ; to: false;loop:1; delay:47000;"
+                   ></a-video>
+      
+              
       <a-sky color="#212020"></a-sky>
     </a-scene>
   </body>
