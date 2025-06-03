@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+  <html>
+  <head>    
+    <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>        
+  </head>
+    
+    <body style="margin: 0px; overflow:  hidden;">      
+    <a-scene>
+      <a-entity position="0 0 -5" rotation="0 100 100">
+        
+      <a-entity visible="false"                
+                gltf-model="url(https://cdn.glitch.global/f83eeeb4-dea3-4081-87aa-1224dd105c5c/pulsar%20angulo%20correcto%20mesh.glb?v=1739335480309)"                
+                animation="property: visible;to:true;loop:1;delay:5000;"
+                animation__2="property:rotation; dur:15000; to: 0 -360 0; easing: linear; loop:100; delay:0;" 
+                animation__3="property:visible; to:false;loop:1; delay:11500;"                
+                ></a-entity>        
+    </a-entity>
+  
+        <a-entity visible="false" position="0 0 -5"                
+                gltf-model="url(https://cdn.glitch.global/f83eeeb4-dea3-4081-87aa-1224dd105c5c/pulsar%20angulo%20correcto%20mesh.glb?v=1739335480309)"
+                
+                animation__4="property: visible;to:true;loop:1;delay:12000;"
+                animation__5="property:rotation; dur:1000; to: 0 -360 0; easing: linear; loop:1000; delay:0;"
+                animation__6="property:visible; to:false;loop:1; delay:28000;"                
+                ></a-entity> 
+      <a-sky color="black"></a-sky>
+    </a-scene>
+  </body>
+</html>
